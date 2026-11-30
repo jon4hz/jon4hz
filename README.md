@@ -38,11 +38,11 @@
 
 #### ⭐ Recent Stars
 
+- [int128/kubelogin](https://github.com/int128/kubelogin) - kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login) (today)
 - [adfinis/bbook](https://github.com/adfinis/bbook) - Browse Zoho customer contacts and sync them to your mail client (2 weeks ago)
 - [music-assistant/local-audio-addon](https://github.com/music-assistant/local-audio-addon) - An add-on (or standalone docker container) to HAOS to enable use of local audio interfaces as sendspin devices via the sendspin-cpp-cli project (3 weeks ago)
 - [kjanat/actionlint](https://github.com/kjanat/actionlint) - Find problems in your GitHub Actions workflows (3 weeks ago)
 - [V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta) - A Subsonic API proxy server that transparently integrates multiple music streaming providers as sources. (1 month ago)
-- [netbirdio/network-manager-vpn-plugin](https://github.com/netbirdio/network-manager-vpn-plugin) -  (1 month ago)
 
 #### 📫 How to reach me
 I'm sure you'll figure something out :)
