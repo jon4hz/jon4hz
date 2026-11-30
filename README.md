@@ -30,11 +30,11 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix: add retries to tasks that fetch stuff from the internet](https://github.com/projectpotos/ansible-collection-potos.base/pull/108) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (today)
 - [feat(roles): role to manage dnf and repos](https://github.com/projectpotos/ansible-collection-potos.roles/pull/72) on [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) (3 days ago)
 - [fix: option to upgrade tooling explicitly](https://github.com/adfinis/ansible-role-the_bastion/pull/94) on [adfinis/ansible-role-the_bastion](https://github.com/adfinis/ansible-role-the_bastion) (3 days ago)
 - [fix: setup-encryption.sh: reference the LUKS device by UUID](https://github.com/ovh/the-bastion/pull/715) on [ovh/the-bastion](https://github.com/ovh/the-bastion) (3 days ago)
 - [chore: ruff doesnt like nested if](https://github.com/projectpotos/ansible-collection-potos.base/pull/104) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 week ago)
-- [chore: enable proxyjump feature in test script](https://github.com/adfinis/terraform-provider-bastion/pull/103) on [adfinis/terraform-provider-bastion](https://github.com/adfinis/terraform-provider-bastion) (1 week ago)
 
 #### ⭐ Recent Stars
 
