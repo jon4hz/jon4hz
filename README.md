@@ -22,11 +22,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [awesome-jellyfin/awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) ([monthly/2026-12](https://github.com/awesome-jellyfin/awesome-jellyfin/releases/tag/monthly/2026-12), today) - A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
 - [adfinis/timed](https://github.com/adfinis/timed) ([v5.26.0](https://github.com/adfinis/timed/releases/tag/v5.26.0), 1 day ago) - Monorepo for the Timed time-tracking application
 - [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.0.0](https://github.com/mogenius/renovate-operator/releases/tag/7.0.0), 6 days ago) - Operator to streamline renovate executions in Kubernetes
 - [projectpotos/shellcheck-jinja](https://github.com/projectpotos/shellcheck-jinja) ([v0.4.0](https://github.com/projectpotos/shellcheck-jinja/releases/tag/v0.4.0), 1 week ago) - Render jinja2 templates with fixture data and lint them with shellcheck.
 - [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([3.2.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/3.2.0), 1 week ago) - Install OpenBao on your system.
-- [adfinis/bbook](https://github.com/adfinis/bbook) ([v0.7.1](https://github.com/adfinis/bbook/releases/tag/v0.7.1), 1 week ago) - Browse Zoho customer contacts and sync them to your mail client
 
 #### 🔨 My recent Pull Requests
 
