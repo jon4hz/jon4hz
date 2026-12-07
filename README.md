@@ -6,8 +6,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
 - [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (1 week ago)
+- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
 - [adfinis/terraform-provider-bastion](https://github.com/adfinis/terraform-provider-bastion) - Terraform/OpenTofu Provider for The Bastion (2 weeks ago)
 - [adfinis/bbook](https://github.com/adfinis/bbook) - Browse Zoho customer contacts and sync them to your mail client (2 weeks ago)
 - [radiorabe/owncloud-theme-rabe](https://github.com/radiorabe/owncloud-theme-rabe) - Theme for RaBe ownCloud (2 weeks ago)
@@ -22,10 +22,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.1.0](https://github.com/mogenius/renovate-operator/releases/tag/7.1.0), today) - Operator to streamline renovate executions in Kubernetes
 - [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.0](https://github.com/adfinis/timed/releases/tag/v5.28.0), today) - Monorepo for the Timed time-tracking application
 - [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.0.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.0.0), 3 days ago) - Install OpenBao on your system.
 - [awesome-jellyfin/awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) ([monthly/2026-12](https://github.com/awesome-jellyfin/awesome-jellyfin/releases/tag/monthly/2026-12), 6 days ago) - A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.0.0](https://github.com/mogenius/renovate-operator/releases/tag/7.0.0), 1 week ago) - Operator to streamline renovate executions in Kubernetes
 - [projectpotos/shellcheck-jinja](https://github.com/projectpotos/shellcheck-jinja) ([v0.4.0](https://github.com/projectpotos/shellcheck-jinja/releases/tag/v0.4.0), 2 weeks ago) - Render jinja2 templates with fixture data and lint them with shellcheck.
 
 #### 🔨 My recent Pull Requests
