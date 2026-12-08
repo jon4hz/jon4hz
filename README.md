@@ -6,7 +6,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [adfinis/bssh](https://github.com/adfinis/bssh) - SSH for The Bastion with fancy autocompletion (today)
+- [adfinis/bssh](https://github.com/adfinis/bssh) - SSH for The Bastion with fancy autocompletion (1 day ago)
 - [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (1 week ago)
 - [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
 - [adfinis/terraform-provider-bastion](https://github.com/adfinis/terraform-provider-bastion) - Terraform/OpenTofu Provider for The Bastion (2 weeks ago)
@@ -22,11 +22,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [adfinis/bssh](https://github.com/adfinis/bssh) ([v0.3.0](https://github.com/adfinis/bssh/releases/tag/v0.3.0), today) - SSH for The Bastion with fancy autocompletion
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.1.0](https://github.com/mogenius/renovate-operator/releases/tag/7.1.0), today) - Operator to streamline renovate executions in Kubernetes
-- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.0](https://github.com/adfinis/timed/releases/tag/v5.28.0), today) - Monorepo for the Timed time-tracking application
-- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.0.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.0.0), 3 days ago) - Install OpenBao on your system.
-- [awesome-jellyfin/awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) ([monthly/2026-12](https://github.com/awesome-jellyfin/awesome-jellyfin/releases/tag/monthly/2026-12), 6 days ago) - A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
+- [adfinis/bssh](https://github.com/adfinis/bssh) ([v0.3.0](https://github.com/adfinis/bssh/releases/tag/v0.3.0), 1 day ago) - SSH for The Bastion with fancy autocompletion
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.1.0](https://github.com/mogenius/renovate-operator/releases/tag/7.1.0), 1 day ago) - Operator to streamline renovate executions in Kubernetes
+- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.0](https://github.com/adfinis/timed/releases/tag/v5.28.0), 1 day ago) - Monorepo for the Timed time-tracking application
+- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.0.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.0.0), 4 days ago) - Install OpenBao on your system.
+- [awesome-jellyfin/awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) ([monthly/2026-12](https://github.com/awesome-jellyfin/awesome-jellyfin/releases/tag/monthly/2026-12), 1 week ago) - A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
 
 #### 🔨 My recent Pull Requests
 
@@ -38,7 +38,7 @@
 
 #### ⭐ Recent Stars
 
-- [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) - AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required. (3 days ago)
+- [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) - AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required. (4 days ago)
 - [int128/kubelogin](https://github.com/int128/kubelogin) - kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login) (1 week ago)
 - [adfinis/bbook](https://github.com/adfinis/bbook) - Browse Zoho customer contacts and sync them to your mail client (3 weeks ago)
 - [music-assistant/local-audio-addon](https://github.com/music-assistant/local-audio-addon) - An add-on (or standalone docker container) to HAOS to enable use of local audio interfaces as sendspin devices via the sendspin-cpp-cli project (1 month ago)
