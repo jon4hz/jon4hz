@@ -22,10 +22,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.0.1](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.0.1), today) - Install OpenBao on your system.
 - [adfinis/bssh](https://github.com/adfinis/bssh) ([v0.3.0](https://github.com/adfinis/bssh/releases/tag/v0.3.0), 1 day ago) - SSH for The Bastion with fancy autocompletion
 - [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.1.0](https://github.com/mogenius/renovate-operator/releases/tag/7.1.0), 1 day ago) - Operator to streamline renovate executions in Kubernetes
 - [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.0](https://github.com/adfinis/timed/releases/tag/v5.28.0), 1 day ago) - Monorepo for the Timed time-tracking application
-- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.0.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.0.0), 4 days ago) - Install OpenBao on your system.
 - [awesome-jellyfin/awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) ([monthly/2026-12](https://github.com/awesome-jellyfin/awesome-jellyfin/releases/tag/monthly/2026-12), 1 week ago) - A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
 
 #### 🔨 My recent Pull Requests
