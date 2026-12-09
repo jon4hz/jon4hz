@@ -22,7 +22,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.1](https://github.com/adfinis/timed/releases/tag/v5.28.1), today) - Monorepo for the Timed time-tracking application
+- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.3](https://github.com/adfinis/timed/releases/tag/v5.28.3), today) - Monorepo for the Timed time-tracking application
 - [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.0.1](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.0.1), 1 day ago) - Install OpenBao on your system.
 - [adfinis/bssh](https://github.com/adfinis/bssh) ([v0.3.0](https://github.com/adfinis/bssh/releases/tag/v0.3.0), 2 days ago) - SSH for The Bastion with fancy autocompletion
 - [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.1.0](https://github.com/mogenius/renovate-operator/releases/tag/7.1.0), 2 days ago) - Operator to streamline renovate executions in Kubernetes
