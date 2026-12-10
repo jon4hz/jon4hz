@@ -6,27 +6,27 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jon4hz/synchub](https://github.com/jon4hz/synchub) -  (1 day ago)
 - [adfinis/bssh](https://github.com/adfinis/bssh) - SSH for The Bastion with fancy autocompletion (3 days ago)
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
 - [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (1 week ago)
+- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
 - [adfinis/terraform-provider-bastion](https://github.com/adfinis/terraform-provider-bastion) - Terraform/OpenTofu Provider for The Bastion (2 weeks ago)
+- [adfinis/bbook](https://github.com/adfinis/bbook) - Browse Zoho customer contacts and sync them to your mail client (2 weeks ago)
 
 #### 🌱 My latest projects
 
 - [jon4hz/jellyfin-plugin-ci](https://github.com/jon4hz/jellyfin-plugin-ci) - 
-- [jon4hz/synchub](https://github.com/jon4hz/synchub) - 
 - [jon4hz/loudest-office](https://github.com/jon4hz/loudest-office) - On a quest to become the loudest office
 - [jon4hz/flowlix](https://github.com/jon4hz/flowlix) - Linux builds for the FlowtoysUpdater
 - [jon4hz/gocloudyourself](https://github.com/jon4hz/gocloudyourself) - Go Cloud Yourself!
+- [jon4hz/gnome-shell-extension-trains](https://github.com/jon4hz/gnome-shell-extension-trains) - 
 
 #### 🔭 Latest releases I've contributed to
 
 - [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.2.0](https://github.com/mogenius/renovate-operator/releases/tag/7.2.0), today) - Operator to streamline renovate executions in Kubernetes
 - [radiorabe/ansible-collection-common](https://github.com/radiorabe/ansible-collection-common) ([v0.15.2](https://github.com/radiorabe/ansible-collection-common/releases/tag/v0.15.2), 1 day ago) - 
-- [jon4hz/synchub](https://github.com/jon4hz/synchub) ([v0.1.0](https://github.com/jon4hz/synchub/releases/tag/v0.1.0), 1 day ago) - 
 - [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.4](https://github.com/adfinis/timed/releases/tag/v5.28.4), 1 day ago) - Monorepo for the Timed time-tracking application
 - [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.0.1](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.0.1), 2 days ago) - Install OpenBao on your system.
+- [adfinis/bssh](https://github.com/adfinis/bssh) ([v0.3.0](https://github.com/adfinis/bssh/releases/tag/v0.3.0), 3 days ago) - SSH for The Bastion with fancy autocompletion
 
 #### 🔨 My recent Pull Requests
 
