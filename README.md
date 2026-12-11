@@ -22,7 +22,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.1.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.1.0), 1 day ago) - Install OpenBao on your system.
+- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.1.1](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.1.1), today) - Install OpenBao on your system.
 - [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.2.0](https://github.com/mogenius/renovate-operator/releases/tag/7.2.0), 1 day ago) - Operator to streamline renovate executions in Kubernetes
 - [radiorabe/ansible-collection-common](https://github.com/radiorabe/ansible-collection-common) ([v0.15.2](https://github.com/radiorabe/ansible-collection-common/releases/tag/v0.15.2), 2 days ago) - 
 - [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.4](https://github.com/adfinis/timed/releases/tag/v5.28.4), 2 days ago) - Monorepo for the Timed time-tracking application
