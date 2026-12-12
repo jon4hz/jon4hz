@@ -6,8 +6,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) - Ansible collection to manage icinga2 (today)
-- [adfinis/bssh](https://github.com/adfinis/bssh) - SSH for The Bastion with fancy autocompletion (4 days ago)
+- [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) - Ansible collection to manage icinga2 (1 day ago)
+- [adfinis/bssh](https://github.com/adfinis/bssh) - SSH for The Bastion with fancy autocompletion (5 days ago)
 - [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (1 week ago)
 - [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
 - [adfinis/terraform-provider-bastion](https://github.com/adfinis/terraform-provider-bastion) - Terraform/OpenTofu Provider for The Bastion (2 weeks ago)
@@ -22,15 +22,15 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.1.1](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.1.1), today) - Install OpenBao on your system.
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.2.0](https://github.com/mogenius/renovate-operator/releases/tag/7.2.0), 1 day ago) - Operator to streamline renovate executions in Kubernetes
-- [radiorabe/ansible-collection-common](https://github.com/radiorabe/ansible-collection-common) ([v0.15.2](https://github.com/radiorabe/ansible-collection-common/releases/tag/v0.15.2), 2 days ago) - 
-- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.4](https://github.com/adfinis/timed/releases/tag/v5.28.4), 2 days ago) - Monorepo for the Timed time-tracking application
-- [adfinis/bssh](https://github.com/adfinis/bssh) ([v0.3.0](https://github.com/adfinis/bssh/releases/tag/v0.3.0), 4 days ago) - SSH for The Bastion with fancy autocompletion
+- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.1.1](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.1.1), 1 day ago) - Install OpenBao on your system.
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.2.0](https://github.com/mogenius/renovate-operator/releases/tag/7.2.0), 2 days ago) - Operator to streamline renovate executions in Kubernetes
+- [radiorabe/ansible-collection-common](https://github.com/radiorabe/ansible-collection-common) ([v0.15.2](https://github.com/radiorabe/ansible-collection-common/releases/tag/v0.15.2), 3 days ago) - 
+- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.4](https://github.com/adfinis/timed/releases/tag/v5.28.4), 3 days ago) - Monorepo for the Timed time-tracking application
+- [adfinis/bssh](https://github.com/adfinis/bssh) ([v0.3.0](https://github.com/adfinis/bssh/releases/tag/v0.3.0), 5 days ago) - SSH for The Bastion with fancy autocompletion
 
 #### 🔨 My recent Pull Requests
 
-- [feat(icinga2_web): icinga for kubernetes support](https://github.com/adfinis/ansible-collection-icinga2/pull/99) on [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) (1 day ago)
+- [feat(icinga2_web): icinga for kubernetes support](https://github.com/adfinis/ansible-collection-icinga2/pull/99) on [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) (2 days ago)
 - [fix: add retries to tasks that fetch stuff from the internet](https://github.com/projectpotos/ansible-collection-potos.base/pull/108) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 week ago)
 - [feat(roles): role to manage dnf and repos](https://github.com/projectpotos/ansible-collection-potos.roles/pull/72) on [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) (2 weeks ago)
 - [fix: option to upgrade tooling explicitly](https://github.com/adfinis/ansible-role-the_bastion/pull/94) on [adfinis/ansible-role-the_bastion](https://github.com/adfinis/ansible-role-the_bastion) (2 weeks ago)
