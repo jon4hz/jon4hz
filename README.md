@@ -6,19 +6,19 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) -  (today)
+- [jon4hz/noctalia-plugin-timed](https://github.com/jon4hz/noctalia-plugin-timed) -  (today)
+- [jon4hz/noctalia-plugin-trains](https://github.com/jon4hz/noctalia-plugin-trains) -  (today)
+- [jon4hz/noctalia-plugin-aareguru](https://github.com/jon4hz/noctalia-plugin-aareguru) -  (today)
 - [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) - Ansible collection to manage icinga2 (3 days ago)
-- [adfinis/bssh](https://github.com/adfinis/bssh) - SSH for The Bastion with fancy autocompletion (1 week ago)
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (2 weeks ago)
-- [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (2 weeks ago)
-- [adfinis/terraform-provider-bastion](https://github.com/adfinis/terraform-provider-bastion) - Terraform/OpenTofu Provider for The Bastion (3 weeks ago)
 
 #### 🌱 My latest projects
 
+- [jon4hz/noctalia-plugin-trains](https://github.com/jon4hz/noctalia-plugin-trains) - 
+- [jon4hz/noctalia-plugin-aareguru](https://github.com/jon4hz/noctalia-plugin-aareguru) - 
+- [jon4hz/noctalia-plugin-timed](https://github.com/jon4hz/noctalia-plugin-timed) - 
+- [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) - 
 - [jon4hz/jellyfin-plugin-ci](https://github.com/jon4hz/jellyfin-plugin-ci) - 
-- [jon4hz/loudest-office](https://github.com/jon4hz/loudest-office) - On a quest to become the loudest office
-- [jon4hz/flowlix](https://github.com/jon4hz/flowlix) - Linux builds for the FlowtoysUpdater
-- [jon4hz/gocloudyourself](https://github.com/jon4hz/gocloudyourself) - Go Cloud Yourself!
-- [jon4hz/gnome-shell-extension-trains](https://github.com/jon4hz/gnome-shell-extension-trains) - 
 
 #### 🔭 Latest releases I've contributed to
 
