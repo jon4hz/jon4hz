@@ -6,11 +6,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jon4hz/noctalia-plugin-timed](https://github.com/jon4hz/noctalia-plugin-timed) -  (1 day ago)
-- [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (1 day ago)
-- [jon4hz/noctalia-plugin-aareguru](https://github.com/jon4hz/noctalia-plugin-aareguru) -  (1 day ago)
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 day ago)
-- [jon4hz/noctalia-plugin-trains](https://github.com/jon4hz/noctalia-plugin-trains) -  (1 day ago)
+- [jon4hz/noctalia-plugin-timed](https://github.com/jon4hz/noctalia-plugin-timed) -  (2 days ago)
+- [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (2 days ago)
+- [jon4hz/noctalia-plugin-aareguru](https://github.com/jon4hz/noctalia-plugin-aareguru) -  (2 days ago)
+- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (2 days ago)
+- [jon4hz/noctalia-plugin-trains](https://github.com/jon4hz/noctalia-plugin-trains) -  (2 days ago)
 
 #### 🌱 My latest projects
 
@@ -22,19 +22,19 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) ([v0.0.1](https://github.com/jon4hz/ansible-collection-noctalia/releases/tag/v0.0.1), 1 day ago) - 
-- [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) ([v0.2.0](https://github.com/adfinis/ansible-collection-icinga2/releases/tag/v0.2.0), 1 day ago) - Ansible collection to manage icinga2
-- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.2.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.2.0), 3 days ago) - Install OpenBao on your system.
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.2.0](https://github.com/mogenius/renovate-operator/releases/tag/7.2.0), 5 days ago) - Operator to streamline renovate executions in Kubernetes
-- [radiorabe/ansible-collection-common](https://github.com/radiorabe/ansible-collection-common) ([v0.15.2](https://github.com/radiorabe/ansible-collection-common/releases/tag/v0.15.2), 6 days ago) - 
+- [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ([v2.20.25](https://github.com/semaphoreui/semaphore/releases/tag/v2.20.25), 1 day ago) - Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
+- [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) ([v0.0.1](https://github.com/jon4hz/ansible-collection-noctalia/releases/tag/v0.0.1), 2 days ago) - 
+- [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) ([v0.2.0](https://github.com/adfinis/ansible-collection-icinga2/releases/tag/v0.2.0), 2 days ago) - Ansible collection to manage icinga2
+- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.2.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.2.0), 4 days ago) - Install OpenBao on your system.
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) ([7.2.0](https://github.com/mogenius/renovate-operator/releases/tag/7.2.0), 6 days ago) - Operator to streamline renovate executions in Kubernetes
 
 #### 🔨 My recent Pull Requests
 
-- [feat(dnf): host_ and group_vars scoped variables](https://github.com/projectpotos/ansible-collection-potos.roles/pull/78) on [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) (1 day ago)
-- [feat: potos wizards](https://github.com/projectpotos/ansible-collection-potos.base/pull/113) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 day ago)
-- [feat: requirements and runtime per host or group](https://github.com/projectpotos/ansible-collection-potos.base/pull/112) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 day ago)
-- [feat(icinga2_web): icinga for kubernetes support](https://github.com/adfinis/ansible-collection-icinga2/pull/99) on [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) (5 days ago)
-- [fix: add retries to tasks that fetch stuff from the internet](https://github.com/projectpotos/ansible-collection-potos.base/pull/108) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (2 weeks ago)
+- [feat: support for systemd pcr policies and pcrlock](https://github.com/projectpotos/ansible-collection-potos.base/pull/114) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 day ago)
+- [feat(dnf): host_ and group_vars scoped variables](https://github.com/projectpotos/ansible-collection-potos.roles/pull/78) on [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) (2 days ago)
+- [feat: potos wizards](https://github.com/projectpotos/ansible-collection-potos.base/pull/113) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (2 days ago)
+- [feat: requirements and runtime per host or group](https://github.com/projectpotos/ansible-collection-potos.base/pull/112) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (2 days ago)
+- [feat(icinga2_web): icinga for kubernetes support](https://github.com/adfinis/ansible-collection-icinga2/pull/99) on [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) (6 days ago)
 
 #### ⭐ Recent Stars
 
