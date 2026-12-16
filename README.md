@@ -22,11 +22,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [radiorabe/actions](https://github.com/radiorabe/actions) ([v0.45.3](https://github.com/radiorabe/actions/releases/tag/v0.45.3), today) - Reusable Actions, like for GitHub (thanks for reading this description, here&#39;s a birb zoo for you: 🐦🦉🦜🐤)
 - [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ([v2.20.26](https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26), today) - Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
 - [projectpotos/actions](https://github.com/projectpotos/actions) ([v0.8.1](https://github.com/projectpotos/actions/releases/tag/v0.8.1), today) - Reusable GitHub Actions workflows and composite actions for all potos projects.
 - [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) ([v0.0.1](https://github.com/jon4hz/ansible-collection-noctalia/releases/tag/v0.0.1), 2 days ago) - 
 - [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) ([v0.2.0](https://github.com/adfinis/ansible-collection-icinga2/releases/tag/v0.2.0), 2 days ago) - Ansible collection to manage icinga2
-- [robertdebock/ansible-role-openbao](https://github.com/robertdebock/ansible-role-openbao) ([4.2.0](https://github.com/robertdebock/ansible-role-openbao/releases/tag/4.2.0), 4 days ago) - Install OpenBao on your system.
 
 #### 🔨 My recent Pull Requests
 
