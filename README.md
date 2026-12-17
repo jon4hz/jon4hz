@@ -22,11 +22,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [openbao/openbao](https://github.com/openbao/openbao) ([v2.7.4](https://github.com/openbao/openbao/releases/tag/v2.7.4), today) - OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.
 - [radiorabe/actions](https://github.com/radiorabe/actions) ([v0.45.3](https://github.com/radiorabe/actions/releases/tag/v0.45.3), 1 day ago) - Reusable Actions, like for GitHub (thanks for reading this description, here&#39;s a birb zoo for you: 🐦🦉🦜🐤)
 - [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ([v2.20.26](https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26), 1 day ago) - Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
 - [projectpotos/actions](https://github.com/projectpotos/actions) ([v0.8.1](https://github.com/projectpotos/actions/releases/tag/v0.8.1), 1 day ago) - Reusable GitHub Actions workflows and composite actions for all potos projects.
 - [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) ([v0.0.1](https://github.com/jon4hz/ansible-collection-noctalia/releases/tag/v0.0.1), 3 days ago) - 
-- [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) ([v0.2.0](https://github.com/adfinis/ansible-collection-icinga2/releases/tag/v0.2.0), 3 days ago) - Ansible collection to manage icinga2
 
 #### 🔨 My recent Pull Requests
 
