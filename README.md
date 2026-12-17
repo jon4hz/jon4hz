@@ -6,11 +6,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (today)
-- [projectpotos/potos-iso-builder](https://github.com/projectpotos/potos-iso-builder) - Custom installation ISO builder for potos linux clients. (today)
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (today)
-- [jon4hz/ansible-collection-misc](https://github.com/jon4hz/ansible-collection-misc) -  (today)
-- [projectpotos/actions](https://github.com/projectpotos/actions) - Reusable GitHub Actions workflows and composite actions for all potos projects. (today)
+- [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (1 day ago)
+- [projectpotos/potos-iso-builder](https://github.com/projectpotos/potos-iso-builder) - Custom installation ISO builder for potos linux clients. (1 day ago)
+- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 day ago)
+- [jon4hz/ansible-collection-misc](https://github.com/jon4hz/ansible-collection-misc) -  (1 day ago)
+- [projectpotos/actions](https://github.com/projectpotos/actions) - Reusable GitHub Actions workflows and composite actions for all potos projects. (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -22,23 +22,23 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [radiorabe/actions](https://github.com/radiorabe/actions) ([v0.45.3](https://github.com/radiorabe/actions/releases/tag/v0.45.3), today) - Reusable Actions, like for GitHub (thanks for reading this description, here&#39;s a birb zoo for you: 🐦🦉🦜🐤)
-- [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ([v2.20.26](https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26), today) - Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
-- [projectpotos/actions](https://github.com/projectpotos/actions) ([v0.8.1](https://github.com/projectpotos/actions/releases/tag/v0.8.1), today) - Reusable GitHub Actions workflows and composite actions for all potos projects.
-- [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) ([v0.0.1](https://github.com/jon4hz/ansible-collection-noctalia/releases/tag/v0.0.1), 2 days ago) - 
-- [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) ([v0.2.0](https://github.com/adfinis/ansible-collection-icinga2/releases/tag/v0.2.0), 2 days ago) - Ansible collection to manage icinga2
+- [radiorabe/actions](https://github.com/radiorabe/actions) ([v0.45.3](https://github.com/radiorabe/actions/releases/tag/v0.45.3), 1 day ago) - Reusable Actions, like for GitHub (thanks for reading this description, here&#39;s a birb zoo for you: 🐦🦉🦜🐤)
+- [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ([v2.20.26](https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26), 1 day ago) - Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
+- [projectpotos/actions](https://github.com/projectpotos/actions) ([v0.8.1](https://github.com/projectpotos/actions/releases/tag/v0.8.1), 1 day ago) - Reusable GitHub Actions workflows and composite actions for all potos projects.
+- [jon4hz/ansible-collection-noctalia](https://github.com/jon4hz/ansible-collection-noctalia) ([v0.0.1](https://github.com/jon4hz/ansible-collection-noctalia/releases/tag/v0.0.1), 3 days ago) - 
+- [adfinis/ansible-collection-icinga2](https://github.com/adfinis/ansible-collection-icinga2) ([v0.2.0](https://github.com/adfinis/ansible-collection-icinga2/releases/tag/v0.2.0), 3 days ago) - Ansible collection to manage icinga2
 
 #### 🔨 My recent Pull Requests
 
-- [fix: drop fedora 44 support](https://github.com/projectpotos/ansible-collection-potos.base/pull/115) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (today)
-- [fix: drop fedora 44 support](https://github.com/projectpotos/actions/pull/46) on [projectpotos/actions](https://github.com/projectpotos/actions) (today)
-- [fix: drop fedora 44 support](https://github.com/projectpotos/ansible-collection-potos.roles/pull/79) on [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) (today)
-- [fix: drop fedora 44 support](https://github.com/projectpotos/potos-iso-builder/pull/148) on [projectpotos/potos-iso-builder](https://github.com/projectpotos/potos-iso-builder) (today)
-- [feat: support for systemd pcr policies and pcrlock](https://github.com/projectpotos/ansible-collection-potos.base/pull/114) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 day ago)
+- [fix: drop fedora 44 support](https://github.com/projectpotos/ansible-collection-potos.base/pull/115) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 day ago)
+- [fix: drop fedora 44 support](https://github.com/projectpotos/actions/pull/46) on [projectpotos/actions](https://github.com/projectpotos/actions) (1 day ago)
+- [fix: drop fedora 44 support](https://github.com/projectpotos/ansible-collection-potos.roles/pull/79) on [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) (1 day ago)
+- [fix: drop fedora 44 support](https://github.com/projectpotos/potos-iso-builder/pull/148) on [projectpotos/potos-iso-builder](https://github.com/projectpotos/potos-iso-builder) (1 day ago)
+- [feat: support for systemd pcr policies and pcrlock](https://github.com/projectpotos/ansible-collection-potos.base/pull/114) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (2 days ago)
 
 #### ⭐ Recent Stars
 
-- [Squiddim/magicmap](https://github.com/Squiddim/magicmap) - Map of which Magic Pass resorts are open near you (today)
+- [Squiddim/magicmap](https://github.com/Squiddim/magicmap) - Map of which Magic Pass resorts are open near you (1 day ago)
 - [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) - AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required. (1 week ago)
 - [int128/kubelogin](https://github.com/int128/kubelogin) - kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login) (2 weeks ago)
 - [adfinis/bbook](https://github.com/adfinis/bbook) - Browse Zoho customer contacts and sync them to your mail client (1 month ago)
