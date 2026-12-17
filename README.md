@@ -30,11 +30,11 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix: use foreman_validate_certs option consistently](https://github.com/radiorabe/ansible-collection-foreman/pull/101) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (today)
+- [chore(meta): fix homepage link](https://github.com/radiorabe/ansible-collection-foreman/pull/100) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (today)
 - [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-foreman/pull/99) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (today)
 - [feat(content): add GlusterFS 10 repo for AlmaLinux 9](https://github.com/radiorabe/ansible-collection-rabe_foreman/pull/360) on [radiorabe/ansible-collection-rabe_foreman](https://github.com/radiorabe/ansible-collection-rabe_foreman) (today)
 - [fix: drop fedora 44 support](https://github.com/projectpotos/ansible-collection-potos.base/pull/115) on [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) (1 day ago)
-- [fix: drop fedora 44 support](https://github.com/projectpotos/actions/pull/46) on [projectpotos/actions](https://github.com/projectpotos/actions) (1 day ago)
-- [fix: drop fedora 44 support](https://github.com/projectpotos/ansible-collection-potos.roles/pull/79) on [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) (1 day ago)
 
 #### ⭐ Recent Stars
 
