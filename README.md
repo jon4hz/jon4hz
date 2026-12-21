@@ -22,11 +22,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.5.0](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.5.0), today) - A collection of Ansible roles to manage Bareos installations.
+- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), today) - Monorepo for the Timed time-tracking application
 - [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) ([v0.1.0](https://github.com/radiorabe/rabe-app/releases/tag/v0.1.0), 1 day ago) - 📻 our radio app
 - [adfinis/ansible-role-bareos_repository](https://github.com/adfinis/ansible-role-bareos_repository) ([v2.8.0](https://github.com/adfinis/ansible-role-bareos_repository/releases/tag/v2.8.0), 3 days ago) - 
 - [openbao/openbao](https://github.com/openbao/openbao) ([v2.7.4](https://github.com/openbao/openbao/releases/tag/v2.7.4), 4 days ago) - OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.
-- [radiorabe/actions](https://github.com/radiorabe/actions) ([v0.45.3](https://github.com/radiorabe/actions/releases/tag/v0.45.3), 5 days ago) - Reusable Actions, like for GitHub (thanks for reading this description, here&#39;s a birb zoo for you: 🐦🦉🦜🐤)
-- [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ([v2.20.26](https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26), 5 days ago) - Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
 
 #### 🔨 My recent Pull Requests
 
