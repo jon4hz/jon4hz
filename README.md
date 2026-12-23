@@ -22,7 +22,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.6.0](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.6.0), 2 days ago) - A collection of Ansible roles to manage Bareos installations.
+- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.7.0](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.7.0), today) - A collection of Ansible roles to manage Bareos installations.
 - [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) ([v2.0.0](https://github.com/adfinis/ansible-role-bareos_sd/releases/tag/v2.0.0), 2 days ago) - 
 - [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), 2 days ago) - Monorepo for the Timed time-tracking application
 - [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) ([v0.1.0](https://github.com/radiorabe/rabe-app/releases/tag/v0.1.0), 3 days ago) - 📻 our radio app
