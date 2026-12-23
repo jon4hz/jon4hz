@@ -6,11 +6,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) -  (1 day ago)
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (4 days ago)
-- [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) - 📻 our radio app (4 days ago)
-- [projectpotos/potos-iso-builder](https://github.com/projectpotos/potos-iso-builder) - Custom installation ISO builder for potos linux clients. (6 days ago)
-- [jon4hz/ansible-collection-misc](https://github.com/jon4hz/ansible-collection-misc) -  (6 days ago)
+- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) -  (2 days ago)
+- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (5 days ago)
+- [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) - 📻 our radio app (5 days ago)
+- [projectpotos/potos-iso-builder](https://github.com/projectpotos/potos-iso-builder) - Custom installation ISO builder for potos linux clients. (1 week ago)
+- [jon4hz/ansible-collection-misc](https://github.com/jon4hz/ansible-collection-misc) -  (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -22,23 +22,23 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.6.0](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.6.0), 1 day ago) - A collection of Ansible roles to manage Bareos installations.
-- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) ([v2.0.0](https://github.com/adfinis/ansible-role-bareos_sd/releases/tag/v2.0.0), 1 day ago) - 
-- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), 1 day ago) - Monorepo for the Timed time-tracking application
-- [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) ([v0.1.0](https://github.com/radiorabe/rabe-app/releases/tag/v0.1.0), 2 days ago) - 📻 our radio app
-- [adfinis/ansible-role-bareos_repository](https://github.com/adfinis/ansible-role-bareos_repository) ([v2.8.0](https://github.com/adfinis/ansible-role-bareos_repository/releases/tag/v2.8.0), 4 days ago) - 
+- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.6.0](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.6.0), 2 days ago) - A collection of Ansible roles to manage Bareos installations.
+- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) ([v2.0.0](https://github.com/adfinis/ansible-role-bareos_sd/releases/tag/v2.0.0), 2 days ago) - 
+- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), 2 days ago) - Monorepo for the Timed time-tracking application
+- [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) ([v0.1.0](https://github.com/radiorabe/rabe-app/releases/tag/v0.1.0), 3 days ago) - 📻 our radio app
+- [adfinis/ansible-role-bareos_repository](https://github.com/adfinis/ansible-role-bareos_repository) ([v2.8.0](https://github.com/adfinis/ansible-role-bareos_repository/releases/tag/v2.8.0), 5 days ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-podman/pull/86) on [radiorabe/ansible-collection-podman](https://github.com/radiorabe/ansible-collection-podman) (4 days ago)
-- [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-foreman-libvirt/pull/60) on [radiorabe/ansible-collection-foreman-libvirt](https://github.com/radiorabe/ansible-collection-foreman-libvirt) (4 days ago)
-- [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-rabe_foreman/pull/361) on [radiorabe/ansible-collection-rabe_foreman](https://github.com/radiorabe/ansible-collection-rabe_foreman) (4 days ago)
-- [fix: use foreman_validate_certs option consistently](https://github.com/radiorabe/ansible-collection-foreman/pull/101) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (5 days ago)
-- [chore(meta): fix homepage link](https://github.com/radiorabe/ansible-collection-foreman/pull/100) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (5 days ago)
+- [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-podman/pull/86) on [radiorabe/ansible-collection-podman](https://github.com/radiorabe/ansible-collection-podman) (5 days ago)
+- [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-foreman-libvirt/pull/60) on [radiorabe/ansible-collection-foreman-libvirt](https://github.com/radiorabe/ansible-collection-foreman-libvirt) (5 days ago)
+- [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-rabe_foreman/pull/361) on [radiorabe/ansible-collection-rabe_foreman](https://github.com/radiorabe/ansible-collection-rabe_foreman) (5 days ago)
+- [fix: use foreman_validate_certs option consistently](https://github.com/radiorabe/ansible-collection-foreman/pull/101) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (6 days ago)
+- [chore(meta): fix homepage link](https://github.com/radiorabe/ansible-collection-foreman/pull/100) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (6 days ago)
 
 #### ⭐ Recent Stars
 
-- [Squiddim/magicmap](https://github.com/Squiddim/magicmap) - Map of which Magic Pass resorts are open near you (6 days ago)
+- [Squiddim/magicmap](https://github.com/Squiddim/magicmap) - Map of which Magic Pass resorts are open near you (1 week ago)
 - [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) - AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required. (2 weeks ago)
 - [int128/kubelogin](https://github.com/int128/kubelogin) - kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login) (3 weeks ago)
 - [adfinis/bbook](https://github.com/adfinis/bbook) - Browse Zoho customer contacts and sync them to your mail client (1 month ago)
