@@ -6,11 +6,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) -  (6 days ago)
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
+- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) -  (1 week ago)
 - [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) - 📻 our radio app (1 week ago)
+- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (1 week ago)
+- [projectpotos/actions](https://github.com/projectpotos/actions) - Reusable GitHub Actions workflows and composite actions for all potos projects. (1 week ago)
 - [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (1 week ago)
-- [jon4hz/ansible-collection-misc](https://github.com/jon4hz/ansible-collection-misc) -  (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -22,9 +22,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.7.0](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.7.0), 4 days ago) - A collection of Ansible roles to manage Bareos installations.
-- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) ([v2.0.0](https://github.com/adfinis/ansible-role-bareos_sd/releases/tag/v2.0.0), 6 days ago) - 
-- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), 6 days ago) - Monorepo for the Timed time-tracking application
+- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.7.0](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.7.0), 5 days ago) - A collection of Ansible roles to manage Bareos installations.
+- [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) ([v2.0.0](https://github.com/adfinis/ansible-role-bareos_sd/releases/tag/v2.0.0), 1 week ago) - 
+- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), 1 week ago) - Monorepo for the Timed time-tracking application
 - [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) ([v0.1.0](https://github.com/radiorabe/rabe-app/releases/tag/v0.1.0), 1 week ago) - 📻 our radio app
 - [adfinis/ansible-role-bareos_repository](https://github.com/adfinis/ansible-role-bareos_repository) ([v2.8.0](https://github.com/adfinis/ansible-role-bareos_repository/releases/tag/v2.8.0), 1 week ago) - 
 
@@ -40,7 +40,7 @@
 
 - [Squiddim/magicmap](https://github.com/Squiddim/magicmap) - Map of which Magic Pass resorts are open near you (1 week ago)
 - [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) - AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required. (3 weeks ago)
-- [int128/kubelogin](https://github.com/int128/kubelogin) - kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login) (3 weeks ago)
+- [int128/kubelogin](https://github.com/int128/kubelogin) - kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login) (4 weeks ago)
 - [adfinis/bbook](https://github.com/adfinis/bbook) - Browse Zoho customer contacts and sync them to your mail client (1 month ago)
 - [music-assistant/local-audio-addon](https://github.com/music-assistant/local-audio-addon) - An add-on (or standalone docker container) to HAOS to enable use of local audio interfaces as sendspin devices via the sendspin-cpp-cli project (1 month ago)
 
