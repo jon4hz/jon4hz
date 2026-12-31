@@ -22,7 +22,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.7.1](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.7.1), today) - A collection of Ansible roles to manage Bareos installations.
+- [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.7.1](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.7.1), 1 day ago) - A collection of Ansible roles to manage Bareos installations.
 - [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) ([v2.0.0](https://github.com/adfinis/ansible-role-bareos_sd/releases/tag/v2.0.0), 1 week ago) - 
 - [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), 1 week ago) - Monorepo for the Timed time-tracking application
 - [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) ([v0.1.0](https://github.com/radiorabe/rabe-app/releases/tag/v0.1.0), 1 week ago) - 📻 our radio app
@@ -33,8 +33,8 @@
 - [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-podman/pull/86) on [radiorabe/ansible-collection-podman](https://github.com/radiorabe/ansible-collection-podman) (1 week ago)
 - [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-foreman-libvirt/pull/60) on [radiorabe/ansible-collection-foreman-libvirt](https://github.com/radiorabe/ansible-collection-foreman-libvirt) (1 week ago)
 - [fix(runtime): allow ansible version &lt;2.23](https://github.com/radiorabe/ansible-collection-rabe_foreman/pull/361) on [radiorabe/ansible-collection-rabe_foreman](https://github.com/radiorabe/ansible-collection-rabe_foreman) (1 week ago)
-- [fix: use foreman_validate_certs option consistently](https://github.com/radiorabe/ansible-collection-foreman/pull/101) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (1 week ago)
-- [chore(meta): fix homepage link](https://github.com/radiorabe/ansible-collection-foreman/pull/100) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (1 week ago)
+- [fix: use foreman_validate_certs option consistently](https://github.com/radiorabe/ansible-collection-foreman/pull/101) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (2 weeks ago)
+- [chore(meta): fix homepage link](https://github.com/radiorabe/ansible-collection-foreman/pull/100) on [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
