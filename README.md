@@ -6,11 +6,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) - Foreman roles and playbooks (today)
+- [radiorabe/ansible-collection-foreman-libvirt](https://github.com/radiorabe/ansible-collection-foreman-libvirt) - Ansible collection for making a host ready to serve as libvirt compute resource in Foreman. (today)
+- [radiorabe/ansible-collection-podman](https://github.com/radiorabe/ansible-collection-podman) - Ansible roles to augment `linux-system-roles.podman`. (today)
 - [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) -  (1 week ago)
-- [projectpotos/ansible-collection-potos.roles](https://github.com/projectpotos/ansible-collection-potos.roles) - Ansible collection with various roles to manage a fleet of linux clients. (2 weeks ago)
 - [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) - 📻 our radio app (2 weeks ago)
-- [projectpotos/ansible-collection-potos.base](https://github.com/projectpotos/ansible-collection-potos.base) - Everything potos needs to manage a fleet of linux clients in an ansible collection. (2 weeks ago)
-- [projectpotos/potos-iso-builder](https://github.com/projectpotos/potos-iso-builder) - Custom installation ISO builder for potos linux clients. (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -22,11 +22,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [radiorabe/ansible-collection-foreman](https://github.com/radiorabe/ansible-collection-foreman) ([v0.11.2](https://github.com/radiorabe/ansible-collection-foreman/releases/tag/v0.11.2), today) - Foreman roles and playbooks
+- [radiorabe/ansible-collection-foreman-libvirt](https://github.com/radiorabe/ansible-collection-foreman-libvirt) ([v0.5.4](https://github.com/radiorabe/ansible-collection-foreman-libvirt/releases/tag/v0.5.4), today) - Ansible collection for making a host ready to serve as libvirt compute resource in Foreman.
+- [radiorabe/ansible-collection-podman](https://github.com/radiorabe/ansible-collection-podman) ([v0.2.2](https://github.com/radiorabe/ansible-collection-podman/releases/tag/v0.2.2), today) - Ansible roles to augment `linux-system-roles.podman`.
 - [adfinis/ansible-role-bareos_sd](https://github.com/adfinis/ansible-role-bareos_sd) ([v2.0.1](https://github.com/adfinis/ansible-role-bareos_sd/releases/tag/v2.0.1), 2 days ago) - 
 - [adfinis/ansible-collection-bareos](https://github.com/adfinis/ansible-collection-bareos) ([v2.7.1](https://github.com/adfinis/ansible-collection-bareos/releases/tag/v2.7.1), 3 days ago) - A collection of Ansible roles to manage Bareos installations.
-- [adfinis/timed](https://github.com/adfinis/timed) ([v5.28.5](https://github.com/adfinis/timed/releases/tag/v5.28.5), 1 week ago) - Monorepo for the Timed time-tracking application
-- [radiorabe/rabe-app](https://github.com/radiorabe/rabe-app) ([v0.1.0](https://github.com/radiorabe/rabe-app/releases/tag/v0.1.0), 1 week ago) - 📻 our radio app
-- [adfinis/ansible-role-bareos_repository](https://github.com/adfinis/ansible-role-bareos_repository) ([v2.8.0](https://github.com/adfinis/ansible-role-bareos_repository/releases/tag/v2.8.0), 2 weeks ago) - 
 
 #### 🔨 My recent Pull Requests
 
